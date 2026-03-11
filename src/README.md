@@ -1,0 +1,1 @@
+membuat program mengecek bilangan prima atau tidak, dan menggunakan perulangan jika ingin mengecek lagi bisa langsung agar tidak run program satu per satu
